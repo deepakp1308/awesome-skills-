@@ -127,6 +127,8 @@ Skills for working with complex file formats:
 | **[frontend-slides](https://github.com/zarazhangrui/frontend-slides)** | Create animation-rich HTML presentations — from scratch or by converting PowerPoint files |
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 
+| **[claude-skills](https://github.com/Sagargupta16/claude-skills)** | Custom skills marketplace with FARM stack patterns, open-source contribution workflows, repository hygiene, and portfolio management |
+
 _More community skills coming soon! Submit a PR to add your skill._
 
 ### Tools
