@@ -133,6 +133,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[Moresl/cchub](https://github.com/Moresl/cchub)** - Desktop app (Tauri 2.0) for managing the full Claude Code ecosystem — MCP servers, skills, hooks, and config profiles in one place
 
 ## ✏️ Creating Your First Skill
 
