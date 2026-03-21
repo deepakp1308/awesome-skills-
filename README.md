@@ -133,6 +133,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[pivoshenko/kasetto](https://github.com/pivoshenko/kasetto)** - An extremely fast AI skills manager written in Rust that syncs skills from GitHub repos into agent environments
 
 ## ✏️ Creating Your First Skill
 
